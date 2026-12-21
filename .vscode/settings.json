@@ -1,0 +1,5 @@
+{
+    "livePreview.portNumber": 3001,
+    "livePreview.openPreviewTarget": "External Browser",
+    "livePreview.defaultPreviewPath": "/index.html"
+}
